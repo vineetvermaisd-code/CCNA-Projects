@@ -1,34 +1,26 @@
 # Multi-Branch Enterprise Network
 
-A Cisco Packet Tracer project where I designed and configured a multi-branch enterprise network with centralized connectivity between three branch offices.
+I built this network in Cisco Packet Tracer to understand how multiple offices of a company can stay connected and communicate with each other.
 
-## Project Overview
+The setup has three branches, each with separate departments and VLANs. All three branches are connected through WAN links, and OSPF is used to exchange routes between them.
 
-The network consists of three branches, each having separate departments and VLANs. All branches are interconnected using WAN links, with OSPF handling dynamic routing.
+### What I worked on
 
-A central router provides connectivity to a simulated ISP network using NAT/PAT.
+- Created separate VLANs for CS & Reception, IT/Admin, and HR/Finance.
+- Planned IP addressing using VLSM.
+- Configured inter-VLAN routing using Router-on-a-Stick.
+- Connected the branches through WAN links.
+- Configured OSPF (Area 0) for routing between branches.
+- Used DHCP for automatic IP assignment.
+- Configured NAT Overload (PAT) for external network access.
+- Set up a DNS and HTTP server to simulate Internet access.
 
-## Key Features
+### Tools & Technologies
 
-- Three interconnected branch networks.
-- VLAN segmentation for CS & Reception, IT/Admin, and HR & Finance.
-- VLSM-based IP addressing.
-- Inter-VLAN routing using Router-on-a-Stick.
-- OSPF dynamic routing (Area 0).
-- DHCP for automatic IP allocation.
-- NAT Overload (PAT) for shared external access.
-- DNS and HTTP services using a simulated Internet Server.
+Cisco Packet Tracer | IPv4 | VLSM | VLAN | 802.1Q | OSPF | DHCP | DNS | HTTP | NAT/PAT
 
-## Technologies Used
+### About the Lab
 
-Cisco Packet Tracer, VLAN, 802.1Q, IPv4, VLSM, OSPF, DHCP, DNS, HTTP, NAT/PAT, and WAN routing.
+The project includes a simulated ISP network and an external web server. It is a hands-on lab focused on understanding enterprise networking, routing, and connectivity between multiple locations.
 
-## Learning Outcomes
-
-This project helped me understand enterprise network design, inter-branch communication, dynamic routing, IP address management, NAT configuration, and network troubleshooting.
-
-## Project Status
-
-Core network configuration and primary ISP connectivity have been implemented and tested in Cisco Packet Tracer.
-
-*Note: The ISP and Internet Server are simulated within Packet Tracer.*
+**Tool:** Cisco Packet Tracer
